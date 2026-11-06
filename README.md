@@ -1,11 +1,14 @@
-# Pibolge19
+# Pibolge19 v2.0 — Malbolge Unshackled (3^19) en Pitón
+
+[![Version](https://img.shields.io/badge/version-2.0-blue.svg)](https://github.com/DannyBaanks/Pibolge19)
+[![Pitón](https://img.shields.io/badge/lenguaje-Pitón-yellow.svg)](https://github.com/DannyBaanks/PITON)
+[![Paridad](https://img.shields.io/badge/paridad%20bolge19-5%2F5%20PASS-brightgreen.svg)]()
 
 Malbolge **Unshackled** (modelo de memoria 3¹⁹ = 1 162 261 467 celdas) escrito
 en [Pitón](https://github.com/DannyBaanks/PITON), el lenguaje de Danny que
 traduce Python a español.
 
-Es el séptimo miembro de la familia -bolge (tras Rustbolge, Swiftbolge, Javolge,
-Cobolge, Wasmbolge, Fortranbolge/Pibolge) pero el primero que vive en 3¹⁹.
+Miembro Unshackled de la **Flota de Consenso Multi-Oráculo v2.0** junto a `Zigbolge19 v2.0`, `Cobolge19 v2.0` y `Fortranbolge19 v2.0`.
 
 ## Semántica (port bit-exacto de `bolge19/main.zig`)
 
